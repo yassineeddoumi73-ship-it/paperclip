@@ -246,7 +246,7 @@ Paperclip is a full control plane, not a wrapper. Before you build any of this y
 │                       PAPERCLIP SERVER                       │
 │                                                              │
 │  ┌───────────┐  ┌───────────┐  ┌───────────┐  ┌───────────┐  │
-│  │Identity & │  │  Work &   │  │ Heartbeat │  │Governance │  │
+│  │Identity & │  │  Work &   │  │ Heartbeat │j  │Governance │  │
 │  │  Access   │  │   Tasks   │  │ Execution │  │& Approvals│  │
 │  └───────────┘  └───────────┘  └───────────┘  └───────────┘  │
 │                                                              │
